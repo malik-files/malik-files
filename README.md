@@ -1,4 +1,4 @@
-##Olá👋
+## Olá👋
 
 Welcome to my profile. I am Malik. I recently completed my MSc in Computer Science, following my BSc in Computer Science and Mathematics. Right now, I'm searching for my best next opportunity while I volunteer with some local groups, take photographs and learn Capoiera and Portuguese (que fixe!). 
 
